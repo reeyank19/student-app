@@ -1,0 +1,2 @@
+<%@ page contentType="text/html;charset=UTF-8" %>
+<!DOCTYPE html><html><head><title>Student Portal</title><link rel="stylesheet" href="${pageContext.request.contextPath}/style.css"></head><body><main class="card"><h1>Student Management Portal</h1><p>Select an application:</p><a class="button" href="register.jsp">Student Registration</a><a class="button" href="marks">Student Marks Management</a></main></body></html>
